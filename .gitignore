@@ -9,3 +9,8 @@ DATA/app.db
 DATA/users.txt
 .streamlit/secrets.toml
 practice/
+*.db
+*.env
+users.txt
+demo.txt
+challenge.txt
