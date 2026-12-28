@@ -118,3 +118,18 @@ def test_ask_ai_without_a_key_does_not_crash():
 def test_short_password_is_refused(tmp_path):
     conn = make_db(tmp_path)
     assert register_user(conn, "Anna", "1234")[0] is False
+    
+    
+from app_model.stats import CovidStats
+
+
+def test_stats_totals_and_death_rate():
+    stats = CovidStats(pd.DataFrame({"cases": [100, 100], "deaths": [1, 3]}))
+    assert stats.total_cases() == 200
+    assert stats.total_deaths() == 4
+    assert stats.death_rate() == 2.0
+
+
+def test_death_rate_with_zero_cases():
+    stats = CovidStats(pd.DataFrame({"cases": [0], "deaths": [0]}))
+    assert stats.death_rate()==0

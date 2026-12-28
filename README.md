@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # COVID-19 Data App
 
@@ -86,6 +86,7 @@ CST1510_CW2/
 │   ├── records.py       # Functions for the records
 │   ├── session.py       # Login state and page protection
 │   └── ai.py            # Data summary and AI call
+│   └── stats.py         # CovidStats class for the dashboard
 ├── tests/
 │   └── test_project.py  # Automated tests
 ├── DATA/                # raw.csv and the local database
@@ -102,7 +103,7 @@ CST1510_CW2/
 python -m pytest tests -v
 ```
 
-The 12 tests cover registration, login, passwords, the database functions and the AI helper. They need no internet connection and no API key.
+The 14 tests cover registration, login, passwords, the database functions, the statistics class and the AI helper. They need no internet connection and no API key.
 
 ## Security
 
