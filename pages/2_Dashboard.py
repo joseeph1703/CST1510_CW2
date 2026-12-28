@@ -5,6 +5,7 @@ import streamlit as st
 from app_model.db import connect_database
 from app_model.records import get_all_records
 from app_model.session import require_login
+from app_model.stats import CovidStats
 
 st.set_page_config(page_title="Dashboard", layout="wide")
 
@@ -71,6 +72,13 @@ st.metric(
     f"{category} with the highest average {value}",
     group_average.idxmax()
 )
+
+stats = CovidStats(df)
+
+s1, s2, s3 = st.columns(3)
+s1.metric("Total cases", f"{stats.total_cases():,}")
+s2.metric("Total deaths", f"{stats.total_deaths():,}")
+s3.metric("Death rate", f"{stats.death_rate():.2f}%")
 
 left, right = st.columns(2)
 
