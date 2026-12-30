@@ -122,4 +122,4 @@ Built for **CST1510**, Middlesex University.
 - **Data:** [disease.sh](https://disease.sh/) open COVID-19 API
 - **Course material:** much of the code follows the CST1510 weekly labs
 - **Libraries:** [requests](https://requests.readthedocs.io/), [Streamlit](https://docs.streamlit.io/), [bcrypt](https://pypi.org/project/bcrypt/), [pandas](https://pandas.pydata.org/), [openai](https://pypi.org/project/openai/), [pytest](https://docs.pytest.org/)
-- **Generative AI:** Claude (Anthropic) was used for explanations, debugging, some exercise code and drafting this README
+- **Generative AI:** Claude (Anthropic) was used for explanations
